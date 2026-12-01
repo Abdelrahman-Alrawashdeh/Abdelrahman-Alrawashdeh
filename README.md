@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/highlights-light.svg"><img src="assets/highlights-dark.svg" width="100%" alt="Highlights: Founder of Sufrti since 2025, 3 live projects, zero-cost self-hosted CI/CD, B.Sc. Cybersecurity 2026"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/highlights-light.svg"><img src="assets/highlights-dark.svg" width="100%" alt="Highlights: Founder of Sufrti since 2025, 4 live projects, zero-cost self-hosted CI/CD, B.Sc. Cybersecurity 2026"></picture>
 </p>
 
 <p align="center">
@@ -34,6 +34,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Abdelrahman-Alrawashdeh/siqaya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-siqaya-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-siqaya-light.svg"><img src="assets/work-siqaya-dark.svg" width="100%" alt="SIQAYA — precision irrigation IoT platform"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Abdelrahman-Alrawashdeh/al-moallem-driving-center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-al-moallem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-al-moallem-light.svg"><img src="assets/work-al-moallem-dark.svg" width="49%" alt="Al-Moallem Driving Center"></picture></a>
   <a href="https://github.com/Abdelrahman-Alrawashdeh/alshubbak-alfalastini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-alshubbak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-alshubbak-light.svg"><img src="assets/work-alshubbak-dark.svg" width="49%" alt="Al-Shubbak Al-Falastini"></picture></a>
 </p>
@@ -42,6 +46,8 @@
   <sub>
     <b>Live:</b>
     <a href="https://sufrti.com">sufrti.com</a>
+    &nbsp;·&nbsp;
+    <a href="https://siqaya.pages.dev/">siqaya.pages.dev</a>
     &nbsp;·&nbsp;
     <a href="https://cyber-eye.abdstpro.workers.dev/">cyber-eye.abdstpro.workers.dev</a>
     &nbsp;·&nbsp;
