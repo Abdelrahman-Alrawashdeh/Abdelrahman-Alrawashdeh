@@ -12,7 +12,7 @@
 </style>
 <g clip-path="url(#r)"><rect width="626" height="420" fill="#fafafa"/><rect width="626" height="420" fill="url(#grid)" mask="url(#gm)"/>
 <rect y="0" width="220" height="2" fill="url(#sweep)"><animate attributeName="x" values="-220;626" dur="5s" repeatCount="indefinite"/></rect>
-
+<circle cx="562" cy="66" r="52" fill="#FFBF18" opacity=".12"><animate attributeName="r" values="46;56;46" dur="4s" repeatCount="indefinite"/></circle><svg x="530" y="28" width="64" height="76" viewBox="10 3 76 91"><path d="M48 5 84 18v29c0 21-16 35-36 45C28 82 12 68 12 47V18Z" fill="#101D35"/><path d="m48 11 30 11v25c0 17-13 30-30 39-17-9-30-22-30-39V22Z" fill="none" stroke="#FFBF18" stroke-width="2"/><circle cx="48" cy="43" r="23" fill="none" stroke="#FFBF18" stroke-width="5.5"/><path d="m26 38 16 6m12 0 16-6" fill="none" stroke="#FFBF18" stroke-width="5" stroke-linecap="round"/><path d="M32 75 42 42h12l10 33" fill="#101D35" stroke="#101D35" stroke-width="7" stroke-linejoin="round"/><path d="m34 74 10-31h8l10 31" fill="none" stroke="#FFBF18" stroke-width="4" stroke-linejoin="round"/><path d="M48 49v5m0 7v6" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
 <g class="s">
 <g class="in"><text x="32" y="56" font-size="15" font-weight="600" letter-spacing="2.2" fill="#2563eb">D</text><text x="70" y="56" font-size="15" font-weight="600" letter-spacing="2.2" fill="#71717a">EDUCATION PLATFORM · JORDAN</text></g>
 <text class="in a1" x="32" y="104" font-size="32" font-weight="700" letter-spacing="-.8" fill="#09090b">Al-Moallem Driving Center</text>
