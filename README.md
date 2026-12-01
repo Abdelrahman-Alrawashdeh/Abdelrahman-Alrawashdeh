@@ -38,8 +38,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abdelrahman-Alrawashdeh/al-moallem-driving-center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-al-moallem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-al-moallem-light.svg"><img src="assets/work-al-moallem-dark.svg" width="49%" alt="Al-Moallem Driving Center"></picture></a>
-  <a href="https://github.com/Abdelrahman-Alrawashdeh/alshubbak-alfalastini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-alshubbak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-alshubbak-light.svg"><img src="assets/work-alshubbak-dark.svg" width="49%" alt="Al-Shubbak Al-Falastini"></picture></a>
+  <a href="https://github.com/Abdelrahman-Alrawashdeh/al-moallem-driving-center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-al-moallem-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-al-moallem-card-light.svg"><img src="assets/work-al-moallem-card-dark.svg" width="49%" alt="Al-Moallem Driving Center"></picture></a>
+  <a href="https://github.com/Abdelrahman-Alrawashdeh/alshubbak-alfalastini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-alshubbak-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-alshubbak-card-light.svg"><img src="assets/work-alshubbak-card-dark.svg" width="49%" alt="Al-Shubbak Al-Falastini"></picture></a>
 </p>
 
 <p align="center">
