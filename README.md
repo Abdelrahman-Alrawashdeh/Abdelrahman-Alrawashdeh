@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abdelrahman-Alrawashdeh/siqaya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-siqaya-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-siqaya-light.svg"><img src="assets/work-siqaya-dark.svg" width="100%" alt="SIQAYA — precision irrigation IoT platform"></picture></a>
+  <a href="https://github.com/Abdelrahman-Alrawashdeh/siqaya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-siqaya-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/work-siqaya-card-light.svg"><img src="assets/work-siqaya-card-dark.svg" width="100%" alt="SIQAYA — precision irrigation IoT platform"></picture></a>
 </p>
 
 <p align="center">
