@@ -49,11 +49,11 @@
     &nbsp;·&nbsp;
     <a href="https://siqaya.pages.dev/">siqaya.pages.dev</a>
     &nbsp;·&nbsp;
-    <a href="https://cyber-eye.abdstpro.workers.dev/">cyber-eye.abdstpro.workers.dev</a>
+    <a href="https://cyber-eye-lab.pages.dev/">cyber-eye-lab.pages.dev</a>
     &nbsp;·&nbsp;
-    <a href="https://almoallem.centerjo.workers.dev/">almoallem.centerjo.workers.dev</a>
+    <a href="https://al-moallem.pages.dev/">al-moallem.pages.dev</a>
     &nbsp;·&nbsp;
-    <a href="https://alshubbak-alfalastini.alshubbakalfalastini.workers.dev/">alshubbak-alfalastini.workers.dev</a>
+    <a href="https://alshubbak.pages.dev/">alshubbak.pages.dev</a>
   </sub>
 </p>
 
